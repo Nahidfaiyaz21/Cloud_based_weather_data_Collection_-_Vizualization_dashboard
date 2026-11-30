@@ -1,4 +1,4 @@
-# Cloud-Based Weather Data Collection & Visualization — Backend API
+#Cloud-Based Weather Data Collection & Visualization — Backend API 
 
 Production-ready Python/Flask backend service that fetches, validates, caches, and serves live weather and 5-day forecast data from OpenWeatherMap for frontend visualization (Group 2), built for Ubuntu (VirtualBox) development and Amazon EC2 production hosting behind Nginx + Gunicorn + Redis.
 
